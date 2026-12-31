@@ -1,0 +1,49 @@
+{
+  "name": "@physmat/web3-exact-amm-wasm",
+  "version": "1.0.0",
+  "description": "Zero-heap stack 256-bit AMM, ERC-4626 audit, flashloan arb bounds, div-before-mul loss & EIP-2929 storage gas collapse.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhysMat Lab <hello@physmatlab.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "cli.mjs",
+    "web3_exact_amm_wasm.wasm",
+    "manifest.sha256.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "web3-exact-amm-wasm": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "wasm",
+    "wasm32",
+    "zero-import",
+    "physmat",
+    "web3",
+    "exact",
+    "amm"
+  ],
+  "homepage": "https://physmatlab.com/tools.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/physmat-lab/web3-exact-amm-wasm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/physmat-lab/web3-exact-amm-wasm/issues"
+  }
+}

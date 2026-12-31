@@ -1,0 +1,10 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V3",
+  "id": "web3_exact_amm_wasm",
+  "pkg_name": "web3-exact-amm-wasm",
+  "wasm_file": "web3_exact_amm_wasm.wasm",
+  "wasm_bytes": 7438,
+  "wasm_sha256": "372f7aab8cd9b6d2827cc2e70daa9d1c79c4890600e52d4d0dc32febb176de26",
+  "zero_imports": true,
+  "sterile_leaks": 0
+}
